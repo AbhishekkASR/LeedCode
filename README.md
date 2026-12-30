@@ -59,6 +59,7 @@
 | [3876-construct-uniform-parity-array-ii](https://github.com/AbhishekkASR/LeedCode/tree/master/3876-construct-uniform-parity-array-ii) |
 | [3903-smallest-stable-index-i](https://github.com/AbhishekkASR/LeedCode/tree/master/3903-smallest-stable-index-i) |
 | [3904-smallest-stable-index-ii](https://github.com/AbhishekkASR/LeedCode/tree/master/3904-smallest-stable-index-ii) |
+| [3926-count-valid-word-occurrences](https://github.com/AbhishekkASR/LeedCode/tree/master/3926-count-valid-word-occurrences) |
 ## Binary Search
 |  |
 | ------- |
@@ -198,6 +199,7 @@
 | [3612-process-string-with-special-operations-i](https://github.com/AbhishekkASR/LeedCode/tree/master/3612-process-string-with-special-operations-i) |
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/AbhishekkASR/LeedCode/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
 | [3734-lexicographically-smallest-palindromic-permutation-greater-than-target](https://github.com/AbhishekkASR/LeedCode/tree/master/3734-lexicographically-smallest-palindromic-permutation-greater-than-target) |
+| [3926-count-valid-word-occurrences](https://github.com/AbhishekkASR/LeedCode/tree/master/3926-count-valid-word-occurrences) |
 ## Backtracking
 |  |
 | ------- |
@@ -253,6 +255,7 @@
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/AbhishekkASR/LeedCode/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/AbhishekkASR/LeedCode/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/AbhishekkASR/LeedCode/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
+| [3926-count-valid-word-occurrences](https://github.com/AbhishekkASR/LeedCode/tree/master/3926-count-valid-word-occurrences) |
 ## Counting
 |  |
 | ------- |
@@ -261,6 +264,7 @@
 | [2833-furthest-point-from-origin](https://github.com/AbhishekkASR/LeedCode/tree/master/2833-furthest-point-from-origin) |
 | [3518-smallest-palindromic-rearrangement-ii](https://github.com/AbhishekkASR/LeedCode/tree/master/3518-smallest-palindromic-rearrangement-ii) |
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/AbhishekkASR/LeedCode/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
+| [3926-count-valid-word-occurrences](https://github.com/AbhishekkASR/LeedCode/tree/master/3926-count-valid-word-occurrences) |
 ## Simulation
 |  |
 | ------- |
